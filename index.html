@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="PickleArrow ($PARROW) is a meme token on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense. Contract announced at launch.">
+<meta name="description" content="PickleArrow ($PARROW) is LIVE on Pons, on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense. CA: 0x62d735001c55709abae84d96dad5a3b3b5855aa0">
 <link rel="icon" href="data:,">
 <title>PickleArrow — $PARROW 🏹 The Pickle With a Bow</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,7 +89,7 @@ h1 .white{color:#fff}
 .ca-pill{margin:26px auto 0;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center;
   background:var(--panel);border:2px dashed var(--brine);border-radius:16px;padding:11px 18px;font-size:.95rem;max-width:100%}
 .ca-pill .k{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;color:var(--brine)}
-.ca-pill .v{font-weight:900}
+.ca-pill .v{font-weight:900;font-family:"IBM Plex Mono",monospace;font-size:.82rem;overflow-wrap:anywhere;min-width:0}
 .hero-art{margin:36px auto 0;max-width:980px;position:relative}
 .hero-art img{width:100%;height:auto;display:block;border-radius:30px;border:4px solid var(--line);box-shadow:var(--shadow)}
 .sticker{position:absolute;font-family:"Bungee",sans-serif;font-size:clamp(.78rem,2.6vw,1.05rem);padding:9px 16px;border-radius:14px;
@@ -165,6 +165,41 @@ figure{margin:0}
   100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1.25);opacity:0}
 }
 
+/* Buy $PARROW */
+.buy-panel{max-width:880px;margin-inline:auto;background:linear-gradient(160deg,var(--panel2),var(--panel));
+  border:4px solid var(--lime);border-radius:30px;padding:36px 30px;text-align:center;
+  box-shadow:0 12px 0 rgba(0,0,0,.45),0 0 54px rgba(166,255,62,.18)}
+.status-pill{display:inline-block;background:var(--gold);color:#241a00;font-weight:900;font-size:.86rem;
+  padding:7px 16px;border-radius:999px;border:3px solid #04170d;box-shadow:0 4px 0 #000;transform:rotate(-1.5deg)}
+.status-pill.live{background:var(--lime);color:#04170d}
+.buy-btn-big{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:560px;
+  margin:24px auto 0;padding:20px 28px;border-radius:20px;border:4px solid #04170d;text-decoration:none;
+  font-family:"Bungee",sans-serif;font-size:clamp(1.05rem,4.4vw,1.55rem);line-height:1.15;
+  background:var(--lime);color:#04170d;box-shadow:0 8px 0 #000;transition:transform .12s,box-shadow .12s}
+.buy-btn-big:hover{transform:translateY(-2px) rotate(-.4deg);box-shadow:0 10px 0 #000}
+.buy-btn-big:active{transform:translateY(4px);box-shadow:0 2px 0 #000}
+.buy-btn-big.is-disabled{background:#33523d;color:#b9d6c2;cursor:not-allowed;box-shadow:0 8px 0 rgba(0,0,0,.55)}
+.buy-btn-big.is-disabled:hover{transform:none;box-shadow:0 8px 0 rgba(0,0,0,.55)}
+.buy-btn-big .soon{font-family:"Nunito",sans-serif;font-weight:900;font-size:.72em;background:#04170d;
+  color:var(--gold);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.buy-note{color:var(--muted);font-weight:700;margin:16px auto 0;max-width:36em}
+.ca-box{margin:26px auto 0;max-width:640px;background:#04170d;border:2px dashed var(--brine);
+  border-radius:18px;padding:18px 20px;text-align:left}
+.ca-box .ca-label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brine);margin-bottom:8px}
+.ca-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ca-value{flex:1 1 220px;min-width:0;font-family:"IBM Plex Mono",monospace;font-weight:600;
+  font-size:.98rem;overflow-wrap:anywhere}
+.ca-copy{flex:none;background:var(--lime);color:#04170d;border:3px solid #04170d;border-radius:12px;
+  padding:9px 18px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #000;transition:transform .12s,box-shadow .12s}
+.ca-copy:hover{transform:translateY(-2px)}
+.ca-copy:active{transform:translateY(2px);box-shadow:0 1px 0 #000}
+.buy-alt{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.steps.steps-3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
+@media(max-width:860px){.steps.steps-3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:540px){.buy-panel{padding:28px 18px}.ca-row{flex-direction:column;align-items:stretch}
+  .ca-copy{width:100%}}
+
 /* How to buy */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:step}
 @media(max-width:960px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -174,7 +209,7 @@ figure{margin:0}
   display:grid;place-items:center;font-family:"Bungee",sans-serif;font-size:1.25rem;box-shadow:0 4px 0 #000;transform:rotate(-6deg);margin-bottom:16px}
 .step h3{font-family:"Bungee",sans-serif;font-weight:400;font-size:1.05rem;margin:0 0 8px;color:#fff}
 .step p{margin:0;color:var(--muted);font-weight:700;font-size:.96rem}
-.warn{margin-top:22px;background:rgba(255,207,63,.1);border:2px dashed var(--gold);border-radius:18px;padding:18px 22px;
+.warn{overflow-wrap:anywhere;margin-top:22px;background:rgba(255,207,63,.1);border:2px dashed var(--gold);border-radius:18px;padding:18px 22px;
   font-weight:800;color:#ffe9a8;text-align:center}
 
 /* Tokenomics */
@@ -183,7 +218,7 @@ figure{margin:0}
 .tok-row{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:18px 0;border-bottom:2px dashed var(--line)}
 .tok-row:last-child{border-bottom:0}
 .tok-row .k{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;color:var(--brine)}
-.tok-row .v{font-weight:900;text-align:right;font-size:1.05rem}
+.tok-row .v{font-weight:900;text-align:right;font-size:1.05rem;overflow-wrap:anywhere;min-width:0}
 .tok-row .v .tba{background:var(--gold);color:#241a00;border-radius:999px;padding:2px 11px;font-size:.85rem;white-space:nowrap}
 .tok-note{text-align:center;color:var(--muted);font-weight:700;max-width:40em;margin:22px auto 0}
 
@@ -199,7 +234,7 @@ figure{margin:0}
 .copy-box{background:var(--panel);border:3px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 8px 0 rgba(0,0,0,.4);
   display:flex;flex-direction:column}
 .copy-box .cb-label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brine);margin-bottom:12px}
-.copy-box p{margin:0 0 18px;font-weight:700;color:var(--ink);flex:1}
+.copy-box p{overflow-wrap:anywhere;margin:0 0 18px;font-weight:700;color:var(--ink);flex:1}
 .copy-btn{align-self:flex-start;background:var(--lime);color:#04170d;border:3px solid #04170d;border-radius:12px;
   padding:9px 18px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #000;transition:transform .12s,box-shadow .12s}
 .copy-btn:hover{transform:translateY(-2px)}
@@ -212,7 +247,7 @@ summary{cursor:pointer;font-weight:900;font-size:1.05rem;padding:20px 0;list-sty
 summary::-webkit-details-marker{display:none}
 summary::after{content:"↗";font-family:"Bungee",sans-serif;color:var(--lime);flex:none;transition:transform .2s}
 details[open] summary::after{transform:rotate(90deg)}
-details p{margin:0 0 22px;color:var(--muted);font-weight:700}
+details p{overflow-wrap:anywhere;margin:0 0 22px;color:var(--muted);font-weight:700}
 
 /* Footer */
 footer{margin-top:96px;background:#020d06;border-top:3px solid var(--line);
@@ -240,11 +275,11 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
     <nav class="nav-links" aria-label="Main">
       <a href="#story">The lore</a>
       <a href="#memes">Memes</a>
-      <a href="#buy">How to buy</a>
+      <a href="#buy">Buy</a>
       <a href="#tokenomics">Tokenomics</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn-dark" href="https://x.com/PickleArrow" target="_blank" rel="noopener" aria-label="PickleArrow on X"><span class="x-logo" aria-hidden="true">𝕏</span><span class="x-handle"> @PickleArrow</span></a>
-      <a class="btn btn-lime" href="#buy">Get ready ↗</a>
+      <a class="btn btn-lime" href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">BUY $PARROW 🏹</a>
     </nav>
   </div>
 </header>
@@ -257,12 +292,12 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
     <p class="ticker-line">$PARROW 🏹</p>
     <p class="lede">A pickle with a bow, zero utility, maximum nonsense. He came from Sherwood Forest with one skill — archery — and absolutely no plan. Welcome to the crunchiest meme on Robinhood Chain.</p>
     <div class="hero-cta">
-      <a class="btn btn-lime" href="#buy">How to buy ↗</a>
+      <a class="btn btn-lime" href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">BUY $PARROW 🏹</a>
       <a class="btn btn-dark" href="https://x.com/PickleArrow" target="_blank" rel="noopener"><span class="x-logo" aria-hidden="true">𝕏</span> @PickleArrow</a>
       <a class="btn btn-gold" href="#memes">Make a meme 😂</a>
     </div>
     <div>
-      <span class="ca-pill"><span class="k">CONTRACT</span><span class="v">Announced at launch — verify before you buy anything</span></span>
+      <span class="ca-pill"><span class="k">CONTRACT · LIVE 🏹</span><span class="v" data-ca-text>0x62d735001c55709abae84d96dad5a3b3b5855aa0</span><span>— verify before you buy anything</span></span>
     </div>
     <div class="hero-art">
       <span class="sticker s1">SO CRUNCHY 🥒</span>
@@ -272,6 +307,51 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
   </div>
 
   <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- BUY $PARROW -->
+  <section id="buy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Buy $PARROW</span>
+        <h2>It&rsquo;s live. <span class="hl">Crunch time.</span> 🏹</h2>
+        <p>$PARROW is LIVE on Pons, on Robinhood Chain. Hit the button, verify the contract address, and join the pickle archer gang.</p>
+      </div>
+      <div class="buy-panel">
+        <span class="status-pill live" id="buy-status">LIVE on Pons 🏹</span>
+        <a class="buy-btn-big" id="buy-btn" href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">BUY $PARROW on Pons <span class="soon" id="buy-btn-badge">🏹</span></a>
+        <p class="buy-note" id="buy-note">Live now on Pons. Verify the contract address below character by character before you swap — copycats are everywhere.</p>
+        <div class="ca-box">
+          <div class="ca-label">Contract address (CA)</div>
+          <div class="ca-row">
+            <span class="ca-value" data-ca-text>0x62d735001c55709abae84d96dad5a3b3b5855aa0</span>
+            <button class="ca-copy" type="button" id="copy-ca">Copy CA</button>
+          </div>
+        </div>
+        <div class="buy-alt">
+          <a class="btn btn-ghost" href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">Open $PARROW on Pons ↗</a>
+          <a class="btn btn-dark" href="https://x.com/PickleArrow" target="_blank" rel="noopener"><span class="x-logo" aria-hidden="true">𝕏</span> @PickleArrow on X</a>
+        </div>
+      </div>
+      <div class="steps steps-3">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>Open Pons</h3>
+          <p>Open the official <a href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">$PARROW listing on Pons</a> with a wallet that supports Robinhood Chain, funded with some ETH.</p>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>Paste the CA</h3>
+          <p>Copy the contract address from the box above and paste it into Pons. Check every character — copycats reuse the name and mascot.</p>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>Swap ETH → $PARROW</h3>
+          <p>Swap ETH for $PARROW, confirm the transaction, then come post memes with the pickle archer gang. 🥒🏹</p>
+        </article>
+      </div>
+      <p class="warn">⚠️ The only official contract address is 0x62d735001c55709abae84d96dad5a3b3b5855aa0. Any other &ldquo;$PARROW&rdquo; is not the real PickleArrow. Never share your seed phrase with anyone, and only ever spend what you can afford to lose — this is a meme coin, not a savings account.</p>
+    </div>
+  </section>
 
   <!-- LORE -->
   <section id="story">
@@ -357,39 +437,6 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
     </div>
   </section>
 
-  <!-- HOW TO BUY -->
-  <section id="buy">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-tag">How to buy</span>
-        <h2>Four steps to <span class="hl">the crunch</span></h2>
-        <p>$PARROW launches on Pons, on Robinhood Chain. Here&rsquo;s the general route once it&rsquo;s live.</p>
-      </div>
-      <div class="steps">
-        <article class="step">
-          <div class="num">1</div>
-          <h3>Get a wallet</h3>
-          <p>Set up a wallet that supports Robinhood Chain and keep your seed phrase somewhere safe and offline. Never share it with anyone — ever.</p>
-        </article>
-        <article class="step">
-          <div class="num">2</div>
-          <h3>Fund it</h3>
-          <p>Add some ETH on Robinhood Chain to your wallet. Start small — this is a meme coin, not a savings account.</p>
-        </article>
-        <article class="step">
-          <div class="num">3</div>
-          <h3>Open Pons</h3>
-          <p>Head to the official $PARROW listing on Pons. Check the contract address character by character against the official announcement.</p>
-        </article>
-        <article class="step">
-          <div class="num">4</div>
-          <h3>Swap &amp; vibe</h3>
-          <p>Swap for $PARROW, confirm the transaction, then come post memes with the rest of the pickle archer gang. 🥒🏹</p>
-        </article>
-      </div>
-      <p class="warn">⚠️ The contract address is announced at launch. Any &ldquo;$PARROW&rdquo; you find before that announcement is not the real PickleArrow — copycats love a good pickle.</p>
-    </div>
-  </section>
 
   <!-- TOKENOMICS -->
   <section id="tokenomics">
@@ -397,7 +444,7 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
       <div class="sec-head">
         <span class="sec-tag">Tokenomics</span>
         <h2>Simple. <span class="hl">Like a pickle.</span></h2>
-        <p>No invented numbers, no mystery allocations. Final details are confirmed on the official Pons listing at launch.</p>
+        <p>No invented numbers, no mystery allocations. Details below match the official Pons listing.</p>
       </div>
       <div class="tokenomics">
         <div class="tok-row"><span class="k">Token name</span><span class="v">PickleArrow</span></div>
@@ -405,8 +452,9 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
         <div class="tok-row"><span class="k">Chain</span><span class="v">Robinhood Chain</span></div>
         <div class="tok-row"><span class="k">Launchpad</span><span class="v">Pons</span></div>
         <div class="tok-row"><span class="k">Type</span><span class="v">Community meme coin 🥒🏹</span></div>
-        <div class="tok-row"><span class="k">Contract</span><span class="v"><span class="tba">Announced at launch</span></span></div>
-        <div class="tok-row"><span class="k">Supply &amp; fees</span><span class="v"><span class="tba">Confirmed on Pons at launch</span></span></div>
+        <div class="tok-row"><span class="k">Contract</span><span class="v mono" data-ca-text style="font-size:.82rem">0x62d735001c55709abae84d96dad5a3b3b5855aa0</span></div>
+        <div class="tok-row"><span class="k">Supply</span><span class="v">1,000,000,000 (1B)</span></div>
+        <div class="tok-row"><span class="k">Creator fee</span><span class="v">2%</span></div>
       </div>
       <p class="tok-note">If a number isn&rsquo;t on the official Pons listing, it isn&rsquo;t official — no matter how confident the screenshot looks.</p>
     </div>
@@ -417,7 +465,7 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
     <div class="wrap">
       <div class="sec-head">
         <span class="sec-tag">Launch kit</span>
-        <h2>Copy. Paste. <span class="hl">Launch.</span></h2>
+        <h2>Copy. Paste. <span class="hl">Post it.</span></h2>
         <p>Ready-made copy for the Pons listing and the timeline — plus the official X cover, ready to upload.</p>
       </div>
       <figure class="cover-show">
@@ -435,13 +483,13 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
         </div>
         <div class="copy-box">
           <div class="cb-label">X bio · @PickleArrow</div>
-          <p>🥒🏹 PickleArrow ($PARROW) | A pickle with a bow. Zero utility, maximum nonsense. Meme token on Robinhood Chain via Pons. CA announced at launch.</p>
-          <button class="copy-btn" type="button" data-copy="🥒🏹 PickleArrow ($PARROW) | A pickle with a bow. Zero utility, maximum nonsense. Meme token on Robinhood Chain via Pons. CA announced at launch.">Copy bio</button>
+          <p>🥒🏹 PickleArrow ($PARROW) | A pickle with a bow. Zero utility, maximum nonsense. Meme token on Robinhood Chain via Pons. Live on Pons 🏹</p>
+          <button class="copy-btn" type="button" data-copy="🥒🏹 PickleArrow ($PARROW) | A pickle with a bow. Zero utility, maximum nonsense. Meme token on Robinhood Chain via Pons. Live on Pons 🏹">Copy bio</button>
         </div>
         <div class="copy-box">
           <div class="cb-label">Launch post</div>
-          <p>$PARROW is live on Pons 🥒🏹 PickleArrow has arrived on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense. Contract: [paste official CA] — verify before you buy, copycats are everywhere.</p>
-          <button class="copy-btn" type="button" data-copy="$PARROW is live on Pons 🥒🏹 PickleArrow has arrived on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense. Contract: [paste official CA] — verify before you buy, copycats are everywhere.">Copy</button>
+          <p>🥒🏹 PickleArrow ($PARROW) is LIVE on Pons, on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense.<br><br>CA: 0x62d735001c55709abae84d96dad5a3b3b5855aa0<br>Buy: https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0<br><br>Verify before you buy — copycats are everywhere.</p>
+          <button class="copy-btn" type="button" data-copy="🥒🏹 PickleArrow ($PARROW) is LIVE on Pons, on Robinhood Chain. A pickle with a bow, zero utility, maximum nonsense. CA: 0x62d735001c55709abae84d96dad5a3b3b5855aa0 Buy: https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0 Verify before you buy — copycats are everywhere.">Copy</button>
         </div>
       </div>
     </div>
@@ -457,11 +505,11 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
       <div class="faq">
         <details>
           <summary>What is PickleArrow?</summary>
-          <p>A community meme coin on Robinhood Chain, launching on Pons. It&rsquo;s a pickle in a Sherwood hat with a bow and one job: maximum nonsense. Zero utility. That&rsquo;s the roadmap.</p>
+          <p>A community meme coin on Robinhood Chain, live on Pons. It&rsquo;s a pickle in a Sherwood hat with a bow and one job: maximum nonsense. Zero utility. That&rsquo;s the roadmap.</p>
         </details>
         <details>
           <summary>Is $PARROW live yet?</summary>
-          <p>Not until the launch is announced through official channels. The contract address will be posted on the official Pons listing at launch — anything claiming to be $PARROW before that is a copycat.</p>
+          <p>Yes — $PARROW is LIVE on Pons, on Robinhood Chain. The official contract address is 0x62d735001c55709abae84d96dad5a3b3b5855aa0. Anything claiming to be $PARROW with a different contract is a copycat.</p>
         </details>
         <details>
           <summary>Will the pickle make me rich?</summary>
@@ -469,7 +517,7 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
         </details>
         <details>
           <summary>Where do I buy it?</summary>
-          <p>On Pons, once the official listing is live. Fund a Robinhood Chain wallet with ETH, open the official $PARROW listing, verify the contract address, and swap. The full walkthrough is in the How to buy section above.</p>
+          <p>On Pons, right now: <a href="https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0" target="_blank" rel="noopener">ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0</a>. Fund a Robinhood Chain wallet with ETH, verify the contract address, and swap. The full walkthrough is in the Buy $PARROW section above.</p>
         </details>
         <details>
           <summary>How do I avoid copycat tokens?</summary>
@@ -477,7 +525,7 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
         </details>
         <details>
           <summary>Is PickleArrow affiliated with Robinhood or Pons?</summary>
-          <p>No. PickleArrow is an independent community meme project launching via the Pons launchpad on Robinhood Chain. It is not affiliated with or endorsed by Robinhood Markets, Inc. or Pons.</p>
+          <p>No. PickleArrow is an independent community meme project launched via the Pons launchpad on Robinhood Chain. It is not affiliated with or endorsed by Robinhood Markets, Inc. or Pons.</p>
         </details>
       </div>
     </div>
@@ -487,17 +535,17 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
 <footer>
   <div class="wrap">
     <p class="big">Stay crunchy. Aim true. 🏹</p>
-    <p>PickleArrow ($PARROW) — a pickle with a bow, zero utility, maximum nonsense. Launching on Pons, on Robinhood Chain.</p>
+    <p>PickleArrow ($PARROW) — a pickle with a bow, zero utility, maximum nonsense. LIVE on Pons, on Robinhood Chain.</p>
     <p style="margin-top:22px"><a class="btn btn-dark" href="https://x.com/PickleArrow" target="_blank" rel="noopener"><span class="x-logo" aria-hidden="true">𝕏</span> Follow @PickleArrow</a></p>
     <nav class="foot-links" aria-label="Footer">
       <a href="#story">The lore</a>
       <a href="#memes">Memes</a>
-      <a href="#buy">How to buy</a>
+      <a href="#buy">Buy $PARROW</a>
       <a href="#tokenomics">Tokenomics</a>
       <a href="#launch">Launch kit</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <p class="disclaimer">Disclaimer: PickleArrow is an experimental community meme coin created for entertainment. Nothing on this website is financial, investment, or trading advice, and nothing here is a promise or guarantee of profit or returns. Meme coins are extremely volatile and can lose all value — do your own research and never spend more than you can afford to lose. The official contract address is announced at launch on Pons; verify it before buying. PickleArrow is not affiliated with or endorsed by Robinhood Markets, Inc. or Pons.</p>
+    <p class="disclaimer">Disclaimer: PickleArrow is an experimental community meme coin created for entertainment. Nothing on this website is financial, investment, or trading advice, and nothing here is a promise or guarantee of profit or returns. Meme coins are extremely volatile and can lose all value — do your own research and never spend more than you can afford to lose. The official contract address is 0x62d735001c55709abae84d96dad5a3b3b5855aa0; verify it before buying. PickleArrow is not affiliated with or endorsed by Robinhood Markets, Inc. or Pons.</p>
   </div>
 </footer>
 
@@ -507,8 +555,21 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
 (function(){
   "use strict";
 
+  /* ============================================================
+     LAUNCH CONFIG — the ONLY place to edit on launch day.
+     Fill in contractAddress + buyUrl and the whole page flips
+     to LIVE: buy button activates, CA shows everywhere, copy works.
+     Never paste a CA you have not
+     verified on the official Pons listing.
+     ============================================================ */
+  var PARROW_CONFIG = {
+    contractAddress: "0x62d735001c55709abae84d96dad5a3b3b5855aa0",
+    buyUrl: "https://ponsfamily.com/launchpad/0x62d735001c55709abae84d96dad5a3b3b5855aa0",
+    launchpadUrl: "https://ponsfamily.com/launchpad"
+  };
+
   /* Marquee */
-  var words = ["$PARROW 🏹","SO CRUNCHY 🥒","ZERO UTILITY","MAXIMUM NONSENSE","A PICKLE WITH A BOW","ROBINHOOD CHAIN","LAUNCHING ON PONS","STAY CRUNCHY"];
+  var words = ["$PARROW 🏹","SO CRUNCHY 🥒","ZERO UTILITY","MAXIMUM NONSENSE","A PICKLE WITH A BOW","ROBINHOOD CHAIN","LIVE ON PONS 🏹","STAY CRUNCHY"];
   var seq = words.map(function(w){ return "<span>" + w + "</span>"; }).join("");
   document.getElementById("marquee").innerHTML = seq + seq;
 
@@ -539,6 +600,48 @@ footer p{color:var(--muted);font-weight:700;max-width:44em;margin:0 auto}
       copyText(btn.getAttribute("data-copy"), "Copied — go make some noise 🥒");
     });
   });
+
+  /* Buy $PARROW — driven entirely by PARROW_CONFIG above */
+  (function initBuy(){
+    var ca = (PARROW_CONFIG.contractAddress || "").trim();
+    var buyUrl = (PARROW_CONFIG.buyUrl || "").trim();
+    var isLive = !!(ca && buyUrl);
+    var buyBtn = document.getElementById("buy-btn");
+    var badge = document.getElementById("buy-btn-badge");
+    var status = document.getElementById("buy-status");
+    var note = document.getElementById("buy-note");
+
+    if (ca){
+      document.querySelectorAll("[data-ca-text]").forEach(function(el){
+        el.textContent = ca;
+      });
+    }
+    if (isLive){
+      buyBtn.href = buyUrl;
+      buyBtn.target = "_blank";
+      buyBtn.rel = "noopener";
+      buyBtn.classList.remove("is-disabled");
+      buyBtn.removeAttribute("aria-disabled");
+      buyBtn.removeAttribute("tabindex");
+      if (badge) badge.textContent = "🏹";
+      status.textContent = "LIVE on Pons 🏹";
+      status.classList.add("live");
+      note.textContent = "Live now on Pons. Verify the contract address below character by character before you swap — copycats are everywhere.";
+    }
+    buyBtn.addEventListener("click", function(e){
+      if (!isLive){
+        e.preventDefault();
+        showToast("Buy link unavailable — check @PickleArrow 🥒🏹");
+      }
+    });
+    document.getElementById("copy-ca").addEventListener("click", function(){
+      if (ca){
+        copyText(ca, "CA copied — verify it on Pons before buying 🏹");
+      } else {
+        showToast("CA unavailable — check @PickleArrow 🥒");
+      }
+    });
+  })();
 
   /* Caption machine */
   var captions = [
